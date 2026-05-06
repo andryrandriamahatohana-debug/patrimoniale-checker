@@ -1,0 +1,33 @@
+2026-05-06 05:05:37  [INFO    ]  Lecture du fichier : input.xlsx
+2026-05-06 05:05:37  [INFO    ]  5 entrée(s) chargée(s)
+2026-05-06 05:05:37  [INFO    ]  Démarrage vérification — 5 entrée(s) | 10 workers parallèles
+2026-05-06 05:05:37  [ERROR   ]  Erreur inattendue ligne 1 : Session.request() got an unexpected keyword argument 'max_redirects'
+2026-05-06 05:05:37  [ERROR   ]  Erreur inattendue ligne 2 : Session.request() got an unexpected keyword argument 'max_redirects'
+2026-05-06 05:05:37  [ERROR   ]  Erreur inattendue ligne 0 : Session.request() got an unexpected keyword argument 'max_redirects'
+2026-05-06 05:05:37  [ERROR   ]  Erreur inattendue ligne 3 : Session.request() got an unexpected keyword argument 'max_redirects'
+2026-05-06 05:05:37  [ERROR   ]  Erreur inattendue ligne 4 : Session.request() got an unexpected keyword argument 'max_redirects'
+2026-05-06 05:05:37  [INFO    ]  Vérification terminée.
+2026-05-06 05:05:37  [INFO    ]  Export du rapport : output.xlsx
+2026-05-06 05:05:37  [INFO    ]  Rapport sauvegardé : output.xlsx
+2026-05-06 05:05:51  [INFO    ]  Lecture du fichier : input.xlsx
+2026-05-06 05:05:51  [INFO    ]  5 entrée(s) chargée(s)
+2026-05-06 05:05:51  [INFO    ]  Démarrage vérification — 5 entrée(s) | 10 workers parallèles
+2026-05-06 05:05:51  [INFO    ]  Startup Innov                  | Site:DOWN | Email:MATCH    | → SUSPECT
+2026-05-06 05:05:51  [INFO    ]  TechVision SARL                | Site:DOWN | Email:MATCH    | → SUSPECT
+2026-05-06 05:05:51  [INFO    ]  La Patrimoniale                | Site:DOWN | Email:MATCH    | → SUSPECT
+2026-05-06 05:05:51  [INFO    ]  Agence Dupont                  | Site:DOWN | Email:MISMATCH | → SUSPECT
+2026-05-06 05:05:51  [INFO    ]  FinanceExpert                  | Site:DOWN | Email:MATCH    | → SUSPECT
+2026-05-06 05:05:51  [INFO    ]  Vérification terminée.
+2026-05-06 05:05:51  [INFO    ]  Export du rapport : output.xlsx
+2026-05-06 05:05:51  [INFO    ]  Rapport sauvegardé : output.xlsx
+2026-05-06 08:48:41  [INFO    ]  Lecture du fichier : input.xlsx
+2026-05-06 08:48:41  [INFO    ]  5 entrée(s) chargée(s)
+2026-05-06 08:48:41  [INFO    ]  Démarrage vérification — 5 entrée(s) | 10 workers parallèles
+2026-05-06 08:48:41  [INFO    ]  Startup Innov                  | Site:DOWN | Email:MATCH    | → SUSPECT
+2026-05-06 08:48:41  [INFO    ]  Agence Dupont                  | Site:DOWN | Email:MISMATCH | → SUSPECT
+2026-05-06 08:48:42  [INFO    ]  La Patrimoniale                | Site:UP   | Email:MATCH    | → VALID
+2026-05-06 08:48:42  [INFO    ]  FinanceExpert                  | Site:DOWN | Email:MATCH    | → SUSPECT
+2026-05-06 08:48:43  [INFO    ]  TechVision SARL                | Site:UP   | Email:MATCH    | → VALID
+2026-05-06 08:48:43  [INFO    ]  Vérification terminée.
+2026-05-06 08:48:43  [INFO    ]  Export du rapport : output.xlsx
+2026-05-06 08:48:43  [INFO    ]  Rapport sauvegardé : output.xlsx

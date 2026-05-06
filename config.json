@@ -1,0 +1,19 @@
+{
+  "http": {
+    "timeout":        8,
+    "max_redirects":  5,
+    "user_agent":     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0 Safari/537.36"
+  },
+  "concurrency": {
+    "max_workers": 10
+  },
+  "excel": {
+    "required_columns": ["nom", "siret", "adresse", "site_web", "email"],
+    "sheet_index": 0
+  },
+  "logging": {
+    "level":   "INFO",
+    "file":    "b2b_checker.log",
+    "console": true
+  }
+}
